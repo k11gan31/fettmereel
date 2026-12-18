@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEREEL FETT — Конкордский Призрак</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- HUD corners -->
+  <div class="hud hud-tl"></div>
+  <div class="hud hud-tr"></div>
+  <div class="hud hud-bl"></div>
+  <div class="hud hud-br"></div>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+    <div class="intro-bg" style="background-image:url('hero.jpg')"></div>
+    <div class="intro-shade"></div>
+    <div class="intro-grid"></div>
+    <div class="intro-content">
+      <p class="intro-tag">CLAN FETT  ·  CONCORDIA  ·  FOUNDING</p>
+      <h1 class="intro-title">
+        <span class="line">MEREEL</span>
+        <span class="line accent">FETT</span>
+      </h1>
+      <p class="intro-sub">Конкордский Призрак</p>
+      <button class="btn-enter" id="btnEnter" type="button">ВОЙТИ В ИСТОРИЮ</button>
+      <p class="intro-credo">This is the Way</p>
+    </div>
+    <div class="intro-scroll-hint" id="scrollHint">↓</div>
+  </section>
+
+  <!-- CHAPTER RAIL -->
+  <nav class="chapter-rail" id="chapterRail">
+    <button class="ch-btn active" data-target="ch-origin">01 · НАЧАЛО</button>
+    <button class="ch-btn" data-target="ch-forge">02 · ЗАКАЛКА</button>
+    <button class="ch-btn" data-target="ch-arena">03 · АРЕНА</button>
+    <button class="ch-btn" data-target="ch-hunt">04 · ОХОТА</button>
+    <button class="ch-btn" data-target="ch-debt">05 · ДОЛГ</button>
+    <button class="ch-btn" data-target="ch-code">06 · КОДЕКС</button>
+  </nav>
+
+  <main id="story" class="story hidden">
+    <!-- PROFILE BAR -->
+    <section class="profile-bar">
+      <div class="pb-item"><span>ИМЯ</span><strong>Mereel Fett</strong></div>
+      <div class="pb-item"><span>ВОЗРАСТ</span><strong>28 зим</strong></div>
+      <div class="pb-item"><span>ПЛАНЕТА</span><strong>Конкордия</strong></div>
+      <div class="pb-item"><span>КЛАН</span><strong>Fett</strong></div>
+      <div class="pb-item"><span>СТАТУС</span><strong>Воин · Foundling</strong></div>
+      <div class="pb-item"><span>НАСТАВНИК</span><strong>Варден Fett</strong></div>
+    </section>
+
+    <!-- CH 01 -->
+    <section class="chapter" id="ch-origin">
+      <div class="ch-num">CHAPTER 01</div>
+      <h2 class="ch-title">Начало</h2>
+      <div class="ch-body">
+        <p>Всё началось резко. Мереелу было пять, когда мир рухнул. Взрывы приближались. Мать прижала его и шептала: «Ничего и никого не бойся, будь сильным, сынок…» — слова заглушил обвал. Она прикрыла его телом. Отец тоже не выжил.</p>
+        <p>Когда грохот стих, пришли реактивные ранцы. Варден Fett услышал стук из-под завала. Под телом женщины нашли ребёнка. Он не плакал. Лицо в саже и крови, глаза — ужас и ярость. Крошечные пальцы царапали бетон. Рядом лежал обгоревший деревянный кораблик.</p>
+        <blockquote>Сильный защищает слабого, пока слабый не станет сильным.<br><cite>— Resol'nare</cite></blockquote>
+        <p>Варден протянул руку: «Идём, adi'ka. Твоя война здесь закончена.» Корабль клана Fett сел на Конкордии — ледяные пустоши, ветер между скал, крепости в ледниках. «Ты — Foundling клана Fett. Твоё имя будет Mereel.»</p>
+      </div>
+    </section>
+
+    <!-- CH 02 -->
+    <section class="chapter alt" id="ch-forge">
+      <div class="ch-num">CHAPTER 02</div>
+      <h2 class="ch-title">Закалка</h2>
+      <div class="ch-body">
+        <p>Холод — первый учитель. Комната Первого Холода: камень, одно одеяло. «Выживай или умри.» Оружие — вторая кожа. Разборка бластеров обмороженными пальцами. Стрельба по сталагмитам с завязанными глазами в пургу. «Целься не глазами — волей.»</p>
+        <p>Первый кровавый урок: оскорбление на охоте. Нож. «Вернись с его поясом или не возвращайся.» Вернулся с разбитым лицом и окровавленным поясом. Шрам над бровью — навсегда.</p>
+        <p>В 13 зим — <em>verd'goten</em>. Три дня в ледяной пустоши. Стая ши'во'шоков. Клык вожака. На четвёртый рассвет он стоял перед старейшинами, обмороженный, но живой. Удар шлемом в грудь. Не упал.</p>
+        <blockquote>Теперь ты готов нести броню. Твоя кровь — наша кровь. Oya, Mereel!</blockquote>
+        <p>Первая броня: кираса из принесённого бескара, наплечники из обломков павших, клык на доспехе. Когда шлем закрылся со щелчком — он перестал быть мальчишкой.</p>
+      </div>
+    </section>
+
+    <!-- ARSENAL strip -->
+    <section class="arsenal-strip" id="arsenal">
+      <div class="ars-head">
+        <span class="ars-label">АРСЕНАЛ</span>
+        <h3>Оружие — вторая кожа</h3>
+      </div>
+      <div class="ars-track" id="arsTrack">
+        <article class="ars-card">
+          <span class="ars-code">01</span>
+          <h4>Westar-35</h4>
+          <p>Парные бластеры. Продолжение рук. Точность и скорость.</p>
+        </article>
+        <article class="ars-card">
+          <span class="ars-code">02</span>
+          <h4>Наручи</h4>
+          <p>Огнемёт · крюк · дротики · электросеть · ракета.</p>
+        </article>
+        <article class="ars-card">
+          <span class="ars-code">03</span>
+          <h4>Westar-11</h4>
+          <p>Компактный резерв. Стеснённые условия.</p>
+        </article>
+        <article class="ars-card">
+          <span class="ars-code">04</span>
+          <h4>Вибро-катана</h4>
+          <p>Против адептов Силы. Решающий аргумент.</p>
+        </article>
+        <article class="ars-card">
+          <span class="ars-code">05</span>
+          <h4>Вибро-нож</h4>
+          <p>Тихая работа из тени. Беззвучно.</p>
+        </article>
+        <article class="ars-card">
+          <span class="ars-code">06</span>
+          <h4>NT-242c</h4>
+          <p>Снайпер. «Стреляй дыханием льда.»</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CH 03 -->
+    <section class="chapter" id="ch-arena">
+      <div class="ch-num">CHAPTER 03</div>
+      <h2 class="ch-title">Арена</h2>
+      <div class="ch-body">
+        <p>Кад Венн — <em>vode</em>, тоже foundling. Контракт на капитана Торна «Железный Кулак» Вейла. Засада. Кад схвачен. Публичная казнь на арене «Перекрёстка»: бой против HK-47.</p>
+        <p>Мереел не спрашивал разрешения. Варден: «Иди. Вернись с ним — или не возвращайся.»</p>
+        <p>Спрыгнул с верхних ярусов. Не поединок — мясорубка. Терпение Конкордии: изматывал дроида, ион в сенсоры, дым, масло. Виброклинок в щель у шеи. Дроид рухнул. Вейлу — выстрел в ногу, не в голову.</p>
+        <blockquote>Забираю брата, не твою жизнь. Но запомни: честь Fett стоит дороже.</blockquote>
+        <p>Кад выжил — без глаза, с хромотой. Ушёл в техники. Мереелу — выговор старейшин и легенда. На станциях его назвали Конкордийским Демоном. Республика объявила награду.</p>
+      </div>
+    </section>
+
+    <!-- CH 04 -->
+    <section class="chapter alt" id="ch-hunt">
+      <div class="ch-num">CHAPTER 04</div>
+      <h2 class="ch-title">Охота</h2>
+      <div class="ch-body">
+        <p>После арены к нему шли не только Fett. Найти купца. Вернуть реликвию. Убрать тирана. Ставки скромные. Гарантия — абсолютная.</p>
+        <p>Сезон с Браланом Скалолазом: контрснайпинг на хребтах, белая накидка. «Стреляй дыханием льда. Между вдохом и выдохом — жизнь.»</p>
+        <p>Нар Шаддаа. Гарн «Стальной Шёпот» научил сетям информаторов. «Информация дороже бескара.»</p>
+        <p>Дроид-шпион с ситского крейсера. Сенатор на Альдераане — токсин под сердечный приступ. Принцип «Ледяной иглы»: чисто, без следов, предоплата в бескаре.</p>
+        <p class="gold-line">Слово Fett стало значить: он придёт. Он сделает. Он не подведёт.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills-panel">
+      <div class="sk-label">БОЕВОЙ ПРОФИЛЬ</div>
+      <div class="sk-grid">
+        <div class="sk"><b>Контрснайпинг</b><span>Любой калибр. Абсолютное терпение.</span></div>
+        <div class="sk"><b>Реакция</b><span>Удар наносит первым. Рефлекс, не расчёт.</span></div>
+        <div class="sk"><b>Воля</b><span>Внушение Силы не берёт.</span></div>
+        <div class="sk"><b>Маскировка</b><span>Дни без движения. Призрак.</span></div>
+        <div class="sk"><b>Следопыт</b><span>Читает время по следу.</span></div>
+        <div class="sk"><b>Фехтование</b><span>Когда плазма клинит — вибросталь.</span></div>
+        <div class="sk"><b>Лидерство</b><span>Тихий голос. Только факты.</span></div>
+        <div class="sk"><b>Пилот / инженер</b><span>Летать и чинить. Учил Варден.</span></div>
+      </div>
+    </section>
+
+    <!-- CH 05 -->
+    <section class="chapter" id="ch-debt">
+      <div class="ch-num">CHAPTER 05</div>
+      <h2 class="ch-title">Долг</h2>
+      <div class="ch-body">
+        <p>Вейл остался жив. Кад — изувечен. Счёт был открыт. Годы сбора данных: маршруты, любовница, бренди, трусость под маской жестокости.</p>
+        <p>Спусковой крючок — рейд Вейла на беззащитное поселение на Джоллисе. Старики. Дети. Рабство.</p>
+        <p>Слух о шагоходе на астероиде X-77. Вейл клюнул. На мостике «Молота» увидел фигуру в броне с когтями ши'во'шока в своём кресле. Десять секунд — его люди на палубе без оружия.</p>
+        <p>Сапог на кисти «железного кулака». Выстрел в живот — не сразу. «За Када. За Джоллис. За всех, кого ты убил.»</p>
+        <p>Жетон Вейла вплавлен в броню Када. Без слов. Долг оплачен.</p>
+        <blockquote class="final">Oya manda.</blockquote>
+      </div>
+    </section>
+
+    <!-- CH 06 CODE -->
+    <section class="chapter code-chapter" id="ch-code">
+      <div class="ch-num">CHAPTER 06</div>
+      <h2 class="ch-title">Resol'nare</h2>
+      <div class="code-list">
+        <div class="code-row"><span class="mando">Ke'juri beskar'gam</span><span class="ru">Носить броню</span></div>
+        <div class="code-row"><span class="mando">Ke'jorhaa'i Mando'a</span><span class="ru">Говорить на мандо'а</span></div>
+        <div class="code-row"><span class="mando">K'ara'novo aliit</span><span class="ru">Защищать семью</span></div>
+        <div class="code-row"><span class="mando">Ke'gaa'tayli aliit bralir</span><span class="ru">Помогать клану преуспевать</span></div>
+        <div class="code-row"><span class="mando">Ke'ba'juri sa Mando'ade</span><span class="ru">Воспитывать детей как мандалорцев</span></div>
+        <div class="code-row"><span class="mando">Ke'shekemi haar Mand'alor</span><span class="ru">Собраться по приказу Мандалора</span></div>
+      </div>
+      <p class="char-note">Неразговорчив. Скрытен. Строг к себе и другим. Угрозу устраняет. Цель достигает. Настоящий момент важнее длинных планов. Независим. Бесстрашен. Решим.</p>
+    </section>
+
+    <footer class="end">
+      <p class="end-way">This is the Way</p>
+      <p class="end-meta">MEREEL FETT  ·  CLAN FETT  ·  CONCORDIA</p>
+      <button class="btn-top" id="btnTop" type="button">↑ НАВЕРХ</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
